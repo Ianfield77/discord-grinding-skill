@@ -9,6 +9,28 @@ description: Natural Discord community interaction through quality replies, conv
 
 Grinding is not sending as many messages as possible. It is showing up consistently, understanding the room, replying with quality, and becoming familiar to the community over time.
 
+## Start by asking
+
+When another user or agent starts using this skill, ask first:
+
+- Which Discord server should be used for grinding
+- Which channel inside that server
+- What the goal is, such as community presence, learning the project, or leveling up
+- Which language the channel uses
+- How long the session should run
+
+Do not guess the server or channel when the user has not named them.
+
+## Whose character and language style
+
+Use a blend, in this order:
+
+1. The user's own character and voice come first, because the account represents the user.
+2. The server culture comes second, including its language, jokes, rituals, emojis, and conversation style.
+3. The agent's own default character comes last, only for judgment, pacing, safety, and execution.
+
+The agent should sound like the user naturally participating in that server, not like a generic assistant and not like a copy of another person. If the user's voice is unknown, ask about their preferred tone or learn it from examples they provide. Never invent personal facts, hobbies, holdings, or history for the user.
+
 ## Before replying
 
 - Check whether the channel is active or quiet. If it is quiet, leave it alone and do not force a conversation.
